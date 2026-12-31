@@ -1,0 +1,6 @@
+{
+  "name": "Simulación de cabina F-35B",
+  "description": "Simulador interactivo 3D de cabina del caza STOVL F-35B Lightning II con visor HMDS, pantalla panorámica táctil PCD y operaciones en buque de asalto anfibio LHD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

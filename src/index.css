@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --cockpit-obsidian: #070a0e;
+  --cockpit-bezel: #0d1218;
+  --cockpit-surface: #121922;
+  --cockpit-line: rgba(148, 163, 184, 0.16);
+  --hmds-green: #42ff96;
+  --hmds-amber: #f59e0b;
+  --hmds-cyan: #38bdf8;
+  --hmds-red: #ef4444;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--cockpit-obsidian);
+  font-family: var(--font-sans);
+}
+
+.hmds-shadow {
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.92)) drop-shadow(0 0 1px rgba(0, 0, 0, 0.95));
+}
+
+.hmds-text-shadow {
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.95),
+    0 0 4px rgba(0, 0, 0, 0.75);
+}
+
+input[type="range"].cockpit-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"].cockpit-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #42ff96;
+  border: 1px solid #070a0e;
+  cursor: pointer;
+}
+
+input[type="range"].cockpit-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #42ff96;
+  border: 1px solid #070a0e;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .transition-transform,
+  .transition-opacity,
+  .transition-colors {
+    transition-duration: 0.01ms !important;
+  }
+}
